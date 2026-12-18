@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="190" viewBox="0 0 580 190">
+<rect width="580" height="190" rx="18" fill="#10160F" stroke="#38BDF8" stroke-width="2"/>
+<rect width="10" height="190" fill="#38BDF8"/>
+<text x="36" y="52" font-family="monospace" font-size="27" font-weight="bold" fill="#F5F0DC">ai-note</text>
+<text x="500" y="52" font-family="monospace" font-size="19" fill="#38BDF8">⭐ 0</text>
+<text x="36" y="94" font-size="20" fill="#C9D6BE">网页一键收藏成结构化笔记</text>
+<text x="36" y="124" font-size="20" fill="#C9D6BE">笔记库 AI 问答 · SSRF 防护</text>
+<rect x="36" y="142" width="259" height="30" rx="15" fill="none" stroke="#38BDF8"/>
+<text x="165.5" y="163" text-anchor="middle" font-family="monospace" font-size="15" fill="#38BDF8">Next.js 16 · Supabase</text>
+</svg>

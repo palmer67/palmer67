@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B0F0C"/><stop offset="1" stop-color="#141A12"/></linearGradient></defs>
+<rect width="1200" height="420" rx="24" fill="url(#bg)"/>
+<g stroke="#2A3324" stroke-width="1"><line x1="0" y1="0" x2="0" y2="420"/><line x1="60" y1="0" x2="60" y2="420"/><line x1="120" y1="0" x2="120" y2="420"/><line x1="180" y1="0" x2="180" y2="420"/><line x1="240" y1="0" x2="240" y2="420"/><line x1="300" y1="0" x2="300" y2="420"/><line x1="360" y1="0" x2="360" y2="420"/><line x1="420" y1="0" x2="420" y2="420"/><line x1="480" y1="0" x2="480" y2="420"/><line x1="540" y1="0" x2="540" y2="420"/><line x1="600" y1="0" x2="600" y2="420"/><line x1="660" y1="0" x2="660" y2="420"/><line x1="720" y1="0" x2="720" y2="420"/><line x1="780" y1="0" x2="780" y2="420"/><line x1="840" y1="0" x2="840" y2="420"/><line x1="900" y1="0" x2="900" y2="420"/><line x1="960" y1="0" x2="960" y2="420"/><line x1="1020" y1="0" x2="1020" y2="420"/><line x1="1080" y1="0" x2="1080" y2="420"/><line x1="1140" y1="0" x2="1140" y2="420"/><line x1="0" y1="0" x2="1200" y2="0"/><line x1="0" y1="60" x2="1200" y2="60"/><line x1="0" y1="120" x2="1200" y2="120"/><line x1="0" y1="180" x2="1200" y2="180"/><line x1="0" y1="240" x2="1200" y2="240"/><line x1="0" y1="300" x2="1200" y2="300"/><line x1="0" y1="360" x2="1200" y2="360"/></g>
+<!-- orbit -->
+<g fill="none" stroke="#FFB000" stroke-opacity=".45"><ellipse cx="920" cy="210" rx="230" ry="90"/><ellipse cx="920" cy="210" rx="230" ry="90" transform="rotate(35 920 210)"/><ellipse cx="920" cy="210" rx="230" ry="90" transform="rotate(-35 920 210)"/></g>
+<circle cx="920" cy="210" r="72" fill="#FFB000"/><text x="920" y="200" text-anchor="middle" font-size="54">🐹</text><text x="920" y="238" text-anchor="middle" font-family="monospace" font-size="15" font-weight="bold" fill="#141A12">HAMSTER</text>
+<g font-family="monospace" font-size="14" fill="#0B0F0C" font-weight="bold">
+<g><rect x="760" y="92" width="118" height="30" rx="15" fill="#7CFC90"/><text x="819" y="112" text-anchor="middle">free tier</text></g>
+<g><rect x="985" y="120" width="104" height="30" rx="15" fill="#FFD166"/><text x="1037" y="140" text-anchor="middle">0$/mo</text></g>
+<g><rect x="790" y="300" width="120" height="30" rx="15" fill="#A7F3D0"/><text x="850" y="320" text-anchor="middle">AI agents</text></g>
+<g><rect x="980" y="285" width="128" height="30" rx="15" fill="#FDE68A"/><text x="1044" y="305" text-anchor="middle">zero-server</text></g></g>
+<!-- terminal -->
+<rect x="56" y="56" width="560" height="308" rx="16" fill="#0E130E" stroke="#3A4A2E" stroke-width="2"/>
+<circle cx="88" cy="86" r="8" fill="#FF5F57"/><circle cx="114" cy="86" r="8" fill="#FEBC2E"/><circle cx="140" cy="86" r="8" fill="#28C840"/>
+<text x="168" y="92" font-family="monospace" font-size="15" fill="#8FA382">hamster@compute: ~/palmer67</text>
+<line x1="56" y1="110" x2="616" y2="110" stroke="#3A4A2E"/>
+<text x="84" y="168" font-family="monospace" font-size="52" font-weight="bold" fill="#FFB000">HAMSTER.EXE</text>
+<text x="84" y="206" font-family="monospace" font-size="19" fill="#7CFC90">&gt; hoarding free compute,</text>
+<text x="84" y="232" font-family="monospace" font-size="19" fill="#7CFC90">&nbsp;&nbsp;one quota at a time_</text>
+<text x="84" y="282" font-family="monospace" font-size="16" fill="#C9D6BE">$ whoami  palmer67 · 独立开发者</text>
+<text x="84" y="310" font-family="monospace" font-size="16" fill="#C9D6BE">$ stack   Python / TypeScript / AI 工具链</text>
+<text x="84" y="338" font-family="monospace" font-size="16" fill="#C9D6BE">$ motto   穷人有穷人的过法</text>
+</svg>

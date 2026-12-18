@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="190" viewBox="0 0 580 190">
+<rect width="580" height="190" rx="18" fill="#10160F" stroke="#FFB000" stroke-width="2"/>
+<rect width="10" height="190" fill="#FFB000"/>
+<text x="36" y="52" font-family="monospace" font-size="27" font-weight="bold" fill="#F5F0DC">github-daily-digest</text>
+<text x="500" y="52" font-family="monospace" font-size="19" fill="#FFB000">⭐ 1</text>
+<text x="36" y="94" font-size="20" fill="#C9D6BE">每天自动挑开源项目，中文讲清</text>
+<text x="36" y="124" font-size="20" fill="#C9D6BE">是什么 / 有什么用 / 多少钱 / 什么坑</text>
+<rect x="36" y="142" width="325" height="30" rx="15" fill="none" stroke="#FFB000"/>
+<text x="198.5" y="163" text-anchor="middle" font-family="monospace" font-size="15" fill="#FFB000">Python · DeepSeek · Actions</text>
+</svg>
