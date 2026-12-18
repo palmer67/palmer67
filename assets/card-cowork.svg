@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="580" height="190" viewBox="0 0 580 190">
-<rect width="580" height="190" rx="18" fill="#10160F" stroke="#7CFC90" stroke-width="2"/>
-<rect width="10" height="190" fill="#7CFC90"/>
-<text x="36" y="52" font-family="monospace" font-size="27" font-weight="bold" fill="#F5F0DC">cowork</text>
-<text x="500" y="52" font-family="monospace" font-size="19" fill="#7CFC90">⭐ 0</text>
-<text x="36" y="94" font-size="20" fill="#C9D6BE">多个 AI agent 同仓并行干活</text>
-<text x="36" y="124" font-size="20" fill="#C9D6BE">文件级占位 · 跨车道共享状态</text>
-<rect x="36" y="142" width="226" height="30" rx="15" fill="none" stroke="#7CFC90"/>
-<text x="149.0" y="163" text-anchor="middle" font-family="monospace" font-size="15" fill="#7CFC90">TypeScript · 零守护进程</text>
+<rect width="580" height="190" rx="18" fill="#EFF9F1" stroke="#2F9E5F" stroke-opacity=".45" stroke-width="1.6"/>
+<rect x="0" y="0" width="8" height="190" fill="#2F9E5F"/>
+<text x="36" y="54" font-family="monospace" font-size="26" font-weight="bold" fill="#2B2620">cowork</text>
+<text x="502" y="54" font-family="monospace" font-size="19" font-weight="bold" fill="#2F9E5F">⭐ 0</text>
+<text x="36" y="96" font-size="20" fill="#5C5540">多个 AI agent 同仓并行干活</text>
+<text x="36" y="126" font-size="20" fill="#5C5540">文件级占位 · 跨车道共享状态</text>
+<rect x="36" y="142" width="226" height="30" rx="15" fill="#FFFFFF" stroke="#2F9E5F" stroke-opacity=".6"/>
+<text x="149.0" y="163" text-anchor="middle" font-family="monospace" font-size="15" fill="#2F9E5F">TypeScript · 零守护进程</text>
 </svg>

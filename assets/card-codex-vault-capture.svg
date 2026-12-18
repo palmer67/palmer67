@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="580" height="190" viewBox="0 0 580 190">
-<rect width="580" height="190" rx="18" fill="#10160F" stroke="#F472B6" stroke-width="2"/>
-<rect width="10" height="190" fill="#F472B6"/>
-<text x="36" y="52" font-family="monospace" font-size="27" font-weight="bold" fill="#F5F0DC">codex-vault-capture</text>
-<text x="500" y="52" font-family="monospace" font-size="19" fill="#F472B6">⭐ 0</text>
-<text x="36" y="94" font-size="20" fill="#C9D6BE">AI 会话结论沉淀 Obsidian</text>
-<text x="36" y="124" font-size="20" fill="#C9D6BE">带索引的确定性笔记写入</text>
-<rect x="36" y="142" width="281" height="30" rx="15" fill="none" stroke="#F472B6"/>
-<text x="176.5" y="163" text-anchor="middle" font-family="monospace" font-size="15" fill="#F472B6">Python · Agent sessions</text>
+<rect width="580" height="190" rx="18" fill="#FFF3EC" stroke="#C2410C" stroke-opacity=".45" stroke-width="1.6"/>
+<rect x="0" y="0" width="8" height="190" fill="#C2410C"/>
+<text x="36" y="54" font-family="monospace" font-size="26" font-weight="bold" fill="#2B2620">codex-vault-capture</text>
+<text x="502" y="54" font-family="monospace" font-size="19" font-weight="bold" fill="#C2410C">⭐ 0</text>
+<text x="36" y="96" font-size="20" fill="#5C5540">AI 会话结论沉淀 Obsidian</text>
+<text x="36" y="126" font-size="20" fill="#5C5540">带索引的确定性笔记写入</text>
+<rect x="36" y="142" width="281" height="30" rx="15" fill="#FFFFFF" stroke="#C2410C" stroke-opacity=".6"/>
+<text x="176.5" y="163" text-anchor="middle" font-family="monospace" font-size="15" fill="#C2410C">Python · Agent sessions</text>
 </svg>

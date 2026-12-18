@@ -5,10 +5,10 @@
 <br>
 
 <div align="center">
-  <a href="https://mcwml.wwxx.uk"><img src="https://img.shields.io/badge/BLOG-HAMSTER.EXE-FFB000?style=for-the-badge&labelColor=141A12" alt="Blog"/></a>
-  <a href="https://github.com/palmer67?tab=followers"><img src="https://img.shields.io/github/followers/palmer67?label=FOLLOWERS&style=for-the-badge&color=7CFC90&labelColor=141A12&logo=github" alt="Followers"/></a>
-  <a href="https://github.com/palmer67?tab=repositories"><img src="https://img.shields.io/github/stars/palmer67?label=STARS&style=for-the-badge&color=FFD166&labelColor=141A12&logo=github" alt="Stars"/></a>
-  <img src="https://komarev.com/ghpvc/?username=palmer67&color=A7F3D0&labelColor=141A12&style=for-the-badge&label=VIEWS" alt="Views"/>
+  <a href="https://mcwml.wwxx.uk"><img src="https://img.shields.io/badge/BLOG-HAMSTER.EXE-FFB000?style=for-the-badge&labelColor=FFF8E7" alt="Blog"/></a>
+  <a href="https://github.com/palmer67?tab=followers"><img src="https://img.shields.io/github/followers/palmer67?label=FOLLOWERS&style=for-the-badge&color=57B06B&labelColor=FFF8E7&logo=github" alt="Followers"/></a>
+  <a href="https://github.com/palmer67?tab=repositories"><img src="https://img.shields.io/github/stars/palmer67?label=STARS&style=for-the-badge&color=E3A008&labelColor=FFF8E7&logo=github" alt="Stars"/></a>
+  <img src="https://komarev.com/ghpvc/?username=palmer67&color=2E9E8B&labelColor=FFF8E7&style=for-the-badge&label=VIEWS" alt="Views"/>
 </div>
 
 <br>
@@ -34,7 +34,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![AI](https://img.shields.io/badge/AI%20Toolchain-FFB000?style=for-the-badge&labelColor=141A12)
+![AI](https://img.shields.io/badge/AI%20Toolchain-FFB000?style=for-the-badge&labelColor=FFF8E7)
 
 </div>
 
